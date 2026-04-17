@@ -5,7 +5,7 @@ def consultar_cgnat():
     
     try:
         # Configuração de Rede
-        ip_pub_input = input("Range de IPs Públicos (ex: 45.175.97.0/24): ")
+        ip_pub_input = input("Range de IPs Públicos (ex: 45.xxx.yyy.zzz/24): ")
         ip_priv_input = input("Pool de IPs Privados (ex: 100.64.0.0/20): ")
         
         net_pub = list(ipaddress.ip_network(ip_pub_input))
